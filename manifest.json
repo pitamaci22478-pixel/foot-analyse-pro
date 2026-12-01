@@ -1,0 +1,16 @@
+{
+  "name": "Foot Analyse Pro 3.0",
+  "short_name": "Foot Analyse",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0d1915",
+  "theme_color": "#78ef9b",
+  "icons": [
+    {
+      "src": "file_000000004df881f4840423647257d758.webp",
+      "sizes": "any",
+      "type": "image/webp"
+    }
+  ]
+}
